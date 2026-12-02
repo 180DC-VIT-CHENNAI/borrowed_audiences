@@ -1,0 +1,412 @@
+creator_id,handle,followers,engagement_rate,language,regional_language,price_instagram,price_youtube,price_sharechat,city_mix,contact_email,notes
+CR-0001,@fit_street74,1.91M,0.0515,English,false,568000,,,mumbai:0.49|chennai:0.31|delhi:0.21,fit_street74@example.com,
+CR-0002,@court_vibe39,238458,4.87%,Malayalam,true,103000,,86000,kochi:0.59|coimbatore:0.25|hyderabad:0.16,court_vibe39@example.com,new to platform
+CR-0003,@vibe_retro75,1319819,0.0683,Hindi,0,747000,,,delhi:0.55|coimbatore:0.27|hyderabad:0.18,,
+CR-0004,@step_step64,631853,0.0530,Tamil,true,319000,538000,241000,chennai:0.67|kochi:0.20|hyderabad:0.13,step_step64@example.com,manager: +91 9870288912
+CR-0005,@style_hype69,556670,0.0774,Hindi,0,346000,625000,,delhi:0.53|bengaluru:0.28|hyderabad:0.19,style_hype69@example.com,
+CR-0006,@street_run1,155125,0.0847,Tamil,yes,108000,157000,,chennai:0.48|mumbai:0.31|hyderabad:0.21,street_run1@example.com,
+CR-0007,@urban_retro89,32073,0.0703,English,no,35000,49000,,mumbai:0.55|chennai:0.27|pune:0.18,urban_retro89@example.com,
+CR-0008,@step_fit26,725K,5.31%,Tamil,true,231000,376000,197000,chennai:0.69|coimbatore:0.18|hyderabad:0.12,step_fit26@example.com,new to platform
+CR-0009,@kicks_retro84,40396,6.08%,Hindi,false,32000,51000,,delhi:0.59|hyderabad:0.24|bengaluru:0.16,kicks_retro84@example.com,
+CR-0010,@court_style79,1416900,4.00%,Hindi,0,293000,556000,,delhi:0.63|chennai:0.22|bengaluru:0.15,,new to platform
+CR-0011,@hype_style8,16133,0.0902,Tamil,1,32000,48000,24000,chennai:0.53|delhi:0.28|kochi:0.19,,manager: +91 9857484087
+CR-0012,@run_street32,227890,0.0605,Malayalam,yes,92000,161000,72000,kochi:0.62|delhi:0.23|coimbatore:0.15,run_street32@example.com,
+CR-0013,@lace_court18,344378,0.0468,English,false,164000,,,mumbai:0.72|hyderabad:0.17|delhi:0.11,lace_court18@example.com,manager: +91 9862662255
+CR-0014,@fit_drip91,460847,6.54%,Kannada,true,281000,,264000,bengaluru:0.50|mumbai:0.30|coimbatore:0.20,fit_drip91@example.com,manager: +91 9879203339
+CR-0015,@run_sole34,16572,0.0608,English,0,25000,,,mumbai:0.74|coimbatore:0.16|bengaluru:0.10,run_sole34@example.com,
+CR-0016,@fit_sole34,32208,0.0841,English,false,44000,,,mumbai:0.48|coimbatore:0.31|hyderabad:0.21,,
+CR-0017,@lace_retro32,18710,0.0654,Malayalam,true,27000,46000,24000,kochi:0.45|hyderabad:0.33|chennai:0.22,,new to platform
+CR-0018,@urban_hype21,2147724,0.0638,English,false,1269000,,,mumbai:0.64|chennai:0.22|coimbatore:0.14,urban_hype21@example.com,manager: +91 9899285347
+CR-0019,@kicks_sole34,518959,0.0669,Kannada,true,209000,321000,161000,bengaluru:0.52|pune:0.29|hyderabad:0.19,,manager: +91 9829309252
+CR-0020,@hype_style68,23109,0.0944,Kannada,1,38000,,29000,bengaluru:0.49|delhi:0.30|pune:0.20,,
+CR-0021,@sole_sole96,17592,8.04%,Telugu,yes,30000,,21000,hyderabad:0.67|coimbatore:0.20|chennai:0.13,,
+CR-0022,@style_kicks62,188K,5.34%,Hindi,false,68000,101000,,delhi:0.54|pune:0.28|coimbatore:0.18,style_kicks62@example.com,new to platform
+CR-0023,@style_urban47,162K,5.82%,Hindi,false,82000,120000,,delhi:0.62|bengaluru:0.23|chennai:0.15,style_urban47@example.com,prefers reels
+CR-0024,@step_run26,1481349,0.0660,Hindi,0,598000,,,delhi:0.68|chennai:0.19|hyderabad:0.13,,
+CR-0025,@step_lace93,1706964,5.57%,English,false,583000,,,mumbai:0.72|coimbatore:0.17|kochi:0.11,step_lace93@example.com,manager: +91 9865148187
+CR-0026,@retro_fit58,1.59M,4.82%,Tamil,yes,508000,821000,371000,chennai:0.47|pune:0.32|hyderabad:0.21,,manager: +91 9870392668
+CR-0027,@vibe_style88,258K,0.0574,English,false,100000,176000,,mumbai:0.62|kochi:0.23|hyderabad:0.15,vibe_style88@example.com,
+CR-0028,@court_fit14,136636,5.64%,Hindi,0,72000,134000,,delhi:0.71|coimbatore:0.18|mumbai:0.12,court_fit14@example.com,prefers reels
+CR-0029,@lace_step34,252K,0.0827,Telugu,true,125000,212000,91000,hyderabad:0.61|chennai:0.24|kochi:0.16,lace_step34@example.com,
+CR-0030,@hype_vibe30,405733,0.0707,English,no,215000,,,mumbai:0.53|kochi:0.28|chennai:0.19,hype_vibe30@example.com,new to platform
+CR-0031,@style_step7,658149,0.0505,Hindi,no,196000,310000,,delhi:0.73|pune:0.16|chennai:0.11,style_step7@example.com,
+CR-0032,@urban_sole45,1484852,8.75%,Hindi,false,827000,1267000,,delhi:0.45|bengaluru:0.33|chennai:0.22,urban_sole45@example.com,prefers reels
+CR-0033,@street_step5,24K,6.95%,English,0,31000,,,mumbai:0.68|bengaluru:0.19|pune:0.13,street_step5@example.com,
+CR-0034,@sole_kicks30,60413,0.0840,English,false,42000,,,mumbai:0.73|coimbatore:0.16|pune:0.11,sole_kicks30@example.com,manager: +91 9872511088
+CR-0035,@drip_fit53,38243,0.0761,Hindi,false,37000,66000,,delhi:0.51|chennai:0.29|mumbai:0.20,drip_fit53@example.com,manager: +91 9814545111
+CR-0036,@trail_trail36,58162,7.28%,Telugu,yes,47000,,42000,hyderabad:0.68|coimbatore:0.19|pune:0.13,trail_trail36@example.com,
+CR-0037,@street_trail30,50043,0.0636,Kannada,yes,36000,49000,33000,bengaluru:0.72|hyderabad:0.17|mumbai:0.11,street_trail30@example.com,prefers reels
+CR-0038,@hype_vibe24,149K,0.0631,Malayalam,true,68000,101000,59000,kochi:0.70|bengaluru:0.18|chennai:0.12,,
+CR-0039,@vibe_hype54,25K,0.0594,English,no,30000,46000,,mumbai:0.67|chennai:0.20|hyderabad:0.13,vibe_hype54@example.com,new to platform
+CR-0040,@vibe_drip19,1.51M,0.0600,English,false,288000,,,mumbai:0.64|chennai:0.22|delhi:0.15,vibe_drip19@example.com,prefers reels
+CR-0041,@lace_retro24,70183,6.92%,Kannada,true,57000,,52000,bengaluru:0.63|delhi:0.22|mumbai:0.15,lace_retro24@example.com,manager: +91 9815598567
+CR-0042,@court_drip3,53K,0.0645,Malayalam,true,45000,71000,36000,kochi:0.58|pune:0.25|hyderabad:0.17,court_drip3@example.com,manager: +91 9875699792
+CR-0043,@street_step84,116303,0.0757,Hindi,0,60000,111000,,delhi:0.60|hyderabad:0.24|pune:0.16,,
+CR-0044,@court_style33,29412,0.0782,Kannada,yes,33000,,25000,bengaluru:0.53|kochi:0.28|delhi:0.19,court_style33@example.com,
+CR-0045,@step_vibe34,18K,0.0756,English,no,30000,,,mumbai:0.75|chennai:0.15|hyderabad:0.10,step_vibe34@example.com,prefers reels
+CR-0046,@street_style63,37K,6.97%,Kannada,true,35000,48000,30000,bengaluru:0.60|mumbai:0.24|coimbatore:0.16,street_style63@example.com,
+CR-0047,@style_urban52,217929,0.0508,Telugu,true,77000,138000,,hyderabad:0.47|mumbai:0.32|chennai:0.21,,
+CR-0048,@hype_drip66,326K,0.0475,Hindi,false,103000,168000,,delhi:0.64|pune:0.21|mumbai:0.14,hype_drip66@example.com,new to platform
+CR-0049,@urban_hype88,102K,0.0415,Tamil,yes,44000,,41000,chennai:0.66|pune:0.20|kochi:0.13,,
+CR-0050,@kicks_kicks56,35751,0.0891,Tamil,true,40000,,,chennai:0.59|pune:0.25|delhi:0.16,,prefers reels
+CR-0051,@vibe_lace69,270327,6.36%,Telugu,yes,153000,218000,109000,hyderabad:0.46|chennai:0.32|pune:0.21,,new to platform
+CR-0052,@trail_street92,17837,0.0978,Telugu,1,34000,,27000,hyderabad:0.56|kochi:0.27|chennai:0.18,,prefers reels
+CR-0053,@lace_trail98,17600,6.74%,English,0,30000,,,mumbai:0.58|hyderabad:0.25|bengaluru:0.17,,
+CR-0054,@run_daily46,311K,0.0755,Hindi,no,149000,278000,,delhi:0.60|coimbatore:0.24|chennai:0.16,run_daily46@example.com,new to platform
+CR-0055,@style_court85,70733,0.0538,Kannada,true,39000,,33000,bengaluru:0.62|chennai:0.23|kochi:0.15,style_court85@example.com,
+CR-0056,@daily_lace34,28587,4.66%,Kannada,true,31000,45000,24000,bengaluru:0.50|delhi:0.30|kochi:0.20,,
+CR-0057,@style_urban78,875K,0.0562,Malayalam,1,244000,436000,201000,kochi:0.59|pune:0.25|hyderabad:0.16,,new to platform
+CR-0058,@drip_urban55,1137001,0.0479,English,0,327000,,,mumbai:0.68|kochi:0.19|bengaluru:0.13,drip_urban55@example.com,prefers reels
+CR-0059,@kicks_vibe67,803689,4.72%,English,0,205000,,,mumbai:0.67|delhi:0.20|bengaluru:0.13,kicks_vibe67@example.com,
+CR-0060,@drip_style9,391446,0.0605,English,no,93000,,,mumbai:0.59|bengaluru:0.25|kochi:0.16,,
+CR-0061,@urban_hype87,452820,0.0705,English,0,280000,499000,,mumbai:0.66|bengaluru:0.20|hyderabad:0.14,urban_hype87@example.com,new to platform
+CR-0062,@vibe_kicks85,174K,0.0484,English,0,59000,,,mumbai:0.61|hyderabad:0.23|bengaluru:0.16,vibe_kicks85@example.com,new to platform
+CR-0063,@lace_retro89,38779,0.0496,Kannada,yes,35000,,32000,bengaluru:0.70|delhi:0.18|pune:0.12,lace_retro89@example.com,new to platform
+CR-0064,@court_retro86,58044,0.0688,Telugu,1,47000,77000,,hyderabad:0.70|chennai:0.18|bengaluru:0.12,court_retro86@example.com,
+CR-0065,@retro_lace37,390391,0.0588,Malayalam,true,125000,,98000,kochi:0.56|coimbatore:0.26|pune:0.18,retro_lace37@example.com,
+CR-0405,@ok_handle2,NaN,0.0468,English,false,164000,,,mumbai:0.72|hyderabad:0.17|delhi:0.11,lace_court18@example.com,manager: +91 9862662255
+CR-0066,@street_step93,118336,0.0558,Hindi,no,60000,91000,,delhi:0.48|mumbai:0.31|pune:0.21,street_step93@example.com,prefers reels
+CR-0067,@court_drip13,39637,0.0841,Tamil,1,45000,,38000,chennai:0.51|pune:0.29|bengaluru:0.19,,manager: +91 9814963055
+CR-0068,@run_hype74,1.30M,0.0783,English,0,749000,,,mumbai:0.61|kochi:0.24|delhi:0.16,,manager: +91 9864310997
+CR-0069,@drip_street47,170791,0.0592,Malayalam,1,69000,,49000,kochi:0.52|pune:0.29|delhi:0.19,,new to platform
+CR-0070,@daily_vibe74,461K,0.0805,Hindi,no,253000,425000,,delhi:0.63|coimbatore:0.22|kochi:0.15,,new to platform
+CR-0071,@kicks_style77,376014,5.05%,Malayalam,true,130000,245000,,kochi:0.55|coimbatore:0.27|delhi:0.18,,manager: +91 9888472842
+CR-0072,@retro_vibe69,933668,5.71%,Kannada,1,265000,,,bengaluru:0.49|coimbatore:0.30|delhi:0.20,retro_vibe69@example.com,manager: +91 9884312914
+CR-0073,@urban_daily62,335K,5.54%,Hindi,0,142000,255000,,delhi:0.52|coimbatore:0.29|chennai:0.19,urban_daily62@example.com,
+CR-0074,@retro_lace34,288K,0.0487,English,0,101000,,,mumbai:0.51|chennai:0.29|coimbatore:0.20,,manager: +91 9847557407
+CR-0075,@sole_urban41,55008,0.0761,Malayalam,true,57000,,48000,kochi:0.66|mumbai:0.20|chennai:0.14,sole_urban41@example.com,
+CR-0076,@daily_kicks26,1158734,0.0630,Hindi,no,600000,,,delhi:0.48|kochi:0.31|chennai:0.21,,prefers reels
+CR-0077,@fit_sole80,100444,0.0570,English,false,70000,130000,,mumbai:0.50|coimbatore:0.30|chennai:0.20,,manager: +91 9828758643
+CR-0078,@hype_fit20,151742,5.24%,Telugu,true,57000,,42000,hyderabad:0.53|coimbatore:0.28|bengaluru:0.19,hype_fit20@example.com,
+CR-0079,@vibe_hype34,154762,0.0574,English,no,83000,,,mumbai:0.68|chennai:0.19|hyderabad:0.13,,
+CR-0080,@drip_style24,31K,0.0623,Hindi,no,37000,57000,,delhi:0.52|chennai:0.29|kochi:0.19,drip_style24@example.com,new to platform
+CR-0081,@daily_trail82,737K,0.0764,Hindi,false,408000,,,delhi:0.69|chennai:0.18|mumbai:0.12,,
+CR-0082,@fit_daily92,53K,3.62%,Hindi,0,32000,,,delhi:0.49|mumbai:0.31|chennai:0.21,,
+CR-0083,@lace_urban3,207299,4.85%,Hindi,false,69000,124000,,delhi:0.48|chennai:0.31|coimbatore:0.21,,prefers reels
+CR-0084,@court_step22,1282468,0.0691,English,0,468000,,,mumbai:0.49|coimbatore:0.30|bengaluru:0.20,,new to platform
+CR-0085,@street_daily67,113534,0.0849,Tamil,yes,108000,,,chennai:0.70|coimbatore:0.18|mumbai:0.12,street_daily67@example.com,
+CR-0086,@urban_urban81,227K,7.44%,Telugu,yes,157000,,142000,hyderabad:0.71|chennai:0.17|coimbatore:0.12,urban_urban81@example.com,prefers reels
+CR-0087,@trail_urban32,1944336,0.0520,Kannada,1,595000,978000,435000,bengaluru:0.72|hyderabad:0.17|kochi:0.11,,
+CR-0088,@vibe_drip31,42K,0.0661,English,no,35000,57000,,mumbai:0.57|kochi:0.26|delhi:0.17,vibe_drip31@example.com,manager: +91 9853684886
+CR-0089,@urban_run95,779191,0.0755,Tamil,1,550000,,431000,chennai:0.65|kochi:0.21|hyderabad:0.14,,
+CR-0090,@trail_vibe51,1291025,7.64%,English,0,742000,1186000,,mumbai:0.67|kochi:0.20|hyderabad:0.13,trail_vibe51@example.com,manager: +91 9889915986
+CR-0091,@lace_hype2,145432,0.0686,English,0,108000,196000,,mumbai:0.74|coimbatore:0.16|bengaluru:0.10,lace_hype2@example.com,prefers reels
+CR-0092,@vibe_step84,211729,0.0449,English,false,105000,,,mumbai:0.48|delhi:0.31|bengaluru:0.21,vibe_step84@example.com,
+CR-0093,@hype_drip68,760288,7.09%,Hindi,no,277000,401000,,delhi:0.66|pune:0.21|hyderabad:0.14,hype_drip68@example.com,
+CR-0094,@lace_drip64,91372,0.0834,Telugu,1,79000,120000,,hyderabad:0.65|delhi:0.21|chennai:0.14,,
+CR-0095,@fit_vibe36,123K,0.0703,Kannada,1,83000,,58000,bengaluru:0.55|coimbatore:0.27|delhi:0.18,fit_vibe36@example.com,new to platform
+CR-0096,@court_trail54,40K,0.0679,English,0,35000,59000,,mumbai:0.45|bengaluru:0.33|hyderabad:0.22,,
+CR-0097,@daily_step84,124398,0.0499,Kannada,yes,59000,108000,47000,bengaluru:0.71|kochi:0.17|delhi:0.12,daily_step84@example.com,manager: +91 9826547593
+CR-0098,@lace_trail61,163578,0.0569,Kannada,true,86000,154000,68000,bengaluru:0.57|hyderabad:0.26|pune:0.17,lace_trail61@example.com,manager: +91 9840504064
+CR-0099,@style_trail2,303K,0.0556,Hindi,false,116000,,,delhi:0.65|kochi:0.21|chennai:0.14,style_trail2@example.com,new to platform
+CR-0100,@vibe_hype4,21249,0.0907,Telugu,1,36000,61000,33000,hyderabad:0.46|kochi:0.32|bengaluru:0.22,,
+CR-0101,@drip_fit73,66635,0.0654,Malayalam,1,48000,,42000,kochi:0.64|delhi:0.22|hyderabad:0.14,drip_fit73@example.com,
+CR-0102,@urban_sole45,26586,0.0727,Tamil,1,36000,67000,32000,chennai:0.70|pune:0.18|delhi:0.12,,manager: +91 9866905057
+CR-0103,@urban_fit8,478K,0.0648,Tamil,yes,298000,,222000,chennai:0.52|hyderabad:0.29|pune:0.19,urban_fit8@example.com,manager: +91 9856604290
+CR-0104,@hype_drip87,462884,0.0607,Hindi,no,163000,,,delhi:0.69|hyderabad:0.18|pune:0.12,,manager: +91 9890353909
+CR-0105,@retro_sole96,16K,0.0696,Hindi,false,26000,,,delhi:0.59|chennai:0.25|coimbatore:0.16,,
+CR-0106,@drip_run93,827457,0.0528,Kannada,true,349000,615000,279000,bengaluru:0.56|hyderabad:0.26|kochi:0.18,,
+CR-0107,@drip_trail78,98832,5.51%,Kannada,true,62000,,,bengaluru:0.60|mumbai:0.24|coimbatore:0.16,drip_trail78@example.com,
+CR-0108,@drip_drip49,2245775,0.0619,Telugu,true,973000,1352000,854000,hyderabad:0.58|kochi:0.25|chennai:0.17,drip_drip49@example.com,prefers reels
+CR-0109,@trail_hype48,211K,0.0497,English,0,70000,,,mumbai:0.55|pune:0.27|coimbatore:0.18,trail_hype48@example.com,
+CR-0110,@fit_urban84,47K,0.0678,Kannada,1,39000,62000,30000,bengaluru:0.67|hyderabad:0.20|delhi:0.13,fit_urban84@example.com,new to platform
+CR-0111,@lace_retro12,239119,5.62%,Kannada,yes,119000,,97000,bengaluru:0.61|pune:0.23|mumbai:0.15,lace_retro12@example.com,
+CR-0112,@vibe_vibe93,158K,0.0689,Kannada,1,112000,,,bengaluru:0.49|chennai:0.31|kochi:0.21,vibe_vibe93@example.com,
+CR-0113,@style_urban69,1.71M,0.0634,Tamil,yes,554000,,465000,chennai:0.65|kochi:0.21|pune:0.14,,manager: +91 9846066199
+CR-0114,@sole_vibe43,1305857,5.70%,Hindi,no,404000,,,delhi:0.71|kochi:0.17|bengaluru:0.12,sole_vibe43@example.com,
+CR-0115,@style_urban50,81722,0.0391,Hindi,0,38000,,,delhi:0.64|mumbai:0.22|chennai:0.14,style_urban50@example.com,
+CR-0116,@fit_vibe71,1618843,0.0595,Tamil,true,811000,1450000,582000,chennai:0.67|coimbatore:0.20|kochi:0.13,,
+CR-0117,@trail_trail33,1455020,0.0703,English,no,664000,,,mumbai:0.47|bengaluru:0.32|delhi:0.21,,new to platform
+CR-0118,@drip_urban31,299020,5.80%,Telugu,1,173000,,129000,hyderabad:0.46|kochi:0.33|delhi:0.22,,
+CR-0119,@lace_daily42,41034,0.0664,Telugu,true,36000,52000,33000,hyderabad:0.73|pune:0.16|kochi:0.11,,new to platform
+CR-0120,@kicks_style27,1242293,0.0720,Tamil,1,695000,1097000,,chennai:0.50|coimbatore:0.30|kochi:0.20,kicks_style27@example.com,
+CR-0121,@style_urban2,433155,0.0516,Malayalam,yes,201000,,155000,kochi:0.73|delhi:0.16|coimbatore:0.11,style_urban2@example.com,new to platform
+CR-0122,@vibe_fit57,719641,0.0607,English,false,244000,428000,,mumbai:0.61|coimbatore:0.23|bengaluru:0.16,,
+CR-0123,@hype_fit30,78631,0.0716,Kannada,true,70000,,53000,bengaluru:0.53|kochi:0.28|chennai:0.19,hype_fit30@example.com,manager: +91 9853761075
+CR-0124,@lace_vibe6,172479,8.27%,Malayalam,true,100000,169000,,kochi:0.47|bengaluru:0.32|delhi:0.21,,
+CR-0125,@street_fit26,33K,0.0759,Telugu,1,36000,57000,31000,hyderabad:0.74|mumbai:0.15|kochi:0.10,,
+CR-0126,@fit_sole35,623K,0.0831,Telugu,yes,384000,,349000,hyderabad:0.74|chennai:0.16|kochi:0.10,,
+CR-0127,@step_hype41,121025,0.0546,Tamil,true,66000,,,chennai:0.67|coimbatore:0.20|pune:0.13,step_hype41@example.com,
+CR-0128,@daily_court74,50970,0.0327,Tamil,true,32000,56000,27000,chennai:0.58|pune:0.25|coimbatore:0.17,daily_court74@example.com,manager: +91 9896882907
+CR-0129,@vibe_retro74,92320,0.0965,English,0,99000,,,mumbai:0.71|hyderabad:0.18|kochi:0.12,vibe_retro74@example.com,
+CR-0130,@vibe_trail58,962K,0.0721,Malayalam,yes,602000,,445000,kochi:0.48|hyderabad:0.31|mumbai:0.21,,manager: +91 9846911705
+CR-0131,@drip_trail92,630K,0.0654,Hindi,no,251000,,,delhi:0.53|chennai:0.28|mumbai:0.19,drip_trail92@example.com,
+CR-0132,@urban_vibe31,1214554,6.00%,Hindi,0,469000,,,delhi:0.58|hyderabad:0.25|kochi:0.17,urban_vibe31@example.com,
+CR-0133,@court_court90,21K,7.91%,English,false,35000,,,mumbai:0.48|coimbatore:0.31|chennai:0.21,,manager: +91 9865685957
+CR-0134,@sole_kicks14,205691,0.0713,Malayalam,yes,123000,,,kochi:0.52|chennai:0.29|coimbatore:0.19,sole_kicks14@example.com,prefers reels
+CR-0135,@trail_step66,1.24M,0.0465,Hindi,false,326000,533000,,delhi:0.57|chennai:0.26|hyderabad:0.17,,
+CR-0136,@street_daily2,71397,7.29%,Hindi,no,46000,,,delhi:0.59|hyderabad:0.25|bengaluru:0.17,street_daily2@example.com,prefers reels
+CR-0137,@sole_retro24,41848,0.0776,Hindi,0,37000,67000,,delhi:0.49|chennai:0.31|coimbatore:0.20,sole_retro24@example.com,new to platform
+CR-0138,@style_street90,231K,7.40%,Kannada,1,103000,152000,,bengaluru:0.66|pune:0.21|mumbai:0.14,style_street90@example.com,manager: +91 9831494182
+CR-0139,@style_drip56,73K,0.0665,Malayalam,1,64000,92000,55000,kochi:0.51|pune:0.29|chennai:0.20,style_drip56@example.com,
+CR-0140,@fit_trail5,66391,0.0561,Telugu,1,52000,,38000,hyderabad:0.53|bengaluru:0.28|mumbai:0.19,fit_trail5@example.com,
+CR-0141,@court_street5,36158,0.0619,Tamil,true,39000,,35000,chennai:0.63|bengaluru:0.22|hyderabad:0.15,court_street5@example.com,
+CR-0142,@urban_run42,22154,0.0692,English,false,29000,41000,,mumbai:0.50|bengaluru:0.30|chennai:0.20,urban_run42@example.com,prefers reels
+CR-0143,@fit_sole97,118329,0.0671,Hindi,no,56000,,,delhi:0.62|kochi:0.23|pune:0.15,fit_sole97@example.com,
+CR-0144,@drip_trail44,23091,6.40%,Telugu,true,28000,,,hyderabad:0.64|chennai:0.22|bengaluru:0.15,drip_trail44@example.com,prefers reels
+CR-0145,@daily_sole97,23535,7.23%,Tamil,true,29000,44000,,chennai:0.46|bengaluru:0.32|mumbai:0.22,,
+CR-0146,@hype_step82,419174,0.0760,Telugu,1,200000,,143000,hyderabad:0.63|mumbai:0.22|pune:0.15,,
+CR-0147,@daily_step52,2127467,0.0562,Telugu,1,939000,,841000,hyderabad:0.65|coimbatore:0.21|pune:0.14,,new to platform
+CR-0148,@urban_drip90,866772,7.15%,English,no,544000,,,mumbai:0.48|hyderabad:0.31|coimbatore:0.21,,new to platform
+CR-0149,@drip_step68,1010487,0.0608,English,0,438000,,,mumbai:0.51|delhi:0.30|coimbatore:0.20,drip_step68@example.com,
+CR-0150,@trail_vibe40,477088,0.0793,English,0,233000,380000,,mumbai:0.53|hyderabad:0.28|kochi:0.19,,new to platform
+CR-0151,@daily_retro18,187K,0.0627,Hindi,0,89000,128000,,delhi:0.59|mumbai:0.25|pune:0.16,daily_retro18@example.com,
+CR-0152,@vibe_urban42,36455,0.0411,English,false,27000,,,mumbai:0.60|pune:0.24|kochi:0.16,vibe_urban42@example.com,manager: +91 9887197079
+CR-0153,@court_step14,210159,0.0682,Kannada,true,150000,,117000,bengaluru:0.64|mumbai:0.22|hyderabad:0.15,,manager: +91 9858558824
+CR-0154,@run_urban58,42588,0.0804,Telugu,true,46000,,36000,hyderabad:0.69|mumbai:0.18|delhi:0.12,,prefers reels
+CR-0155,@run_step51,58349,0.0683,English,false,53000,80000,,mumbai:0.74|pune:0.16|bengaluru:0.10,,manager: +91 9855868184
+CR-0156,@style_style29,228K,0.0451,Malayalam,yes,107000,,86000,kochi:0.53|delhi:0.28|pune:0.19,,prefers reels
+CR-0157,@sole_vibe3,29361,0.0655,Hindi,no,36000,53000,,delhi:0.48|bengaluru:0.31|hyderabad:0.21,,
+CR-0158,@lace_lace37,147561,3.15%,Malayalam,yes,51000,77000,,kochi:0.62|hyderabad:0.23|delhi:0.15,,prefers reels
+CR-0159,@daily_urban10,131207,0.0805,Hindi,0,96000,175000,,delhi:0.74|chennai:0.16|hyderabad:0.10,,
+CR-0160,@urban_lace72,39799,6.52%,Hindi,0,32000,,,delhi:0.67|coimbatore:0.20|pune:0.13,,new to platform
+CR-0161,@kicks_court99,20676,0.0727,Tamil,true,31000,,22000,chennai:0.56|hyderabad:0.27|pune:0.18,kicks_court99@example.com,
+CR-0162,@step_drip56,875K,0.0443,English,false,323000,,,mumbai:0.68|delhi:0.19|kochi:0.13,step_drip56@example.com,
+CR-0163,@vibe_step14,961400,0.0622,Tamil,1,415000,,,chennai:0.51|bengaluru:0.29|hyderabad:0.20,vibe_step14@example.com,
+CR-0164,@fit_fit1,277268,0.0574,Telugu,yes,145000,266000,106000,hyderabad:0.56|mumbai:0.26|delhi:0.17,fit_fit1@example.com,new to platform
+CR-0165,@run_run24,911200,0.0610,Kannada,1,435000,,321000,bengaluru:0.68|chennai:0.19|mumbai:0.13,run_run24@example.com,
+CR-0166,@lace_kicks24,22K,0.0890,Tamil,yes,33000,,28000,chennai:0.65|mumbai:0.21|coimbatore:0.14,,
+CR-0167,@lace_step59,344646,0.0736,Telugu,1,168000,280000,126000,hyderabad:0.46|chennai:0.32|coimbatore:0.21,,prefers reels
+CR-0168,@run_drip57,1086918,0.0701,Tamil,true,517000,,401000,chennai:0.55|kochi:0.27|bengaluru:0.18,run_drip57@example.com,new to platform
+CR-0169,@sole_run59,16044,0.0625,Kannada,true,26000,37000,24000,bengaluru:0.55|mumbai:0.27|pune:0.18,sole_run59@example.com,
+CR-0170,@urban_style84,412469,6.45%,Telugu,1,258000,404000,243000,hyderabad:0.71|chennai:0.17|pune:0.12,urban_style84@example.com,new to platform
+CR-0171,@run_court44,21841,0.0856,Tamil,yes,36000,66000,29000,chennai:0.50|pune:0.30|coimbatore:0.20,run_court44@example.com,
+CR-0172,@run_street50,463798,5.97%,English,false,220000,,,mumbai:0.49|bengaluru:0.30|chennai:0.20,run_street50@example.com,prefers reels
+CR-0173,@step_kicks29,1175783,9.68%,Hindi,false,807000,1200000,,delhi:0.54|coimbatore:0.28|bengaluru:0.19,,manager: +91 9839396330
+CR-0174,@sole_urban47,19429,6.06%,Tamil,yes,26000,42000,20000,chennai:0.49|mumbai:0.31|bengaluru:0.21,sole_urban47@example.com,
+CR-0175,@vibe_sole16,267K,0.0832,Kannada,1,216000,378000,176000,bengaluru:0.51|kochi:0.29|chennai:0.20,,manager: +91 9873750086
+CR-0176,@drip_fit3,404K,5.94%,Tamil,true,167000,307000,119000,chennai:0.65|coimbatore:0.21|kochi:0.14,drip_fit3@example.com,manager: +91 9821001344
+CR-0177,@lace_lace61,71K,0.0642,Kannada,true,48000,,,bengaluru:0.64|pune:0.22|hyderabad:0.15,lace_lace61@example.com,
+CR-0178,@step_style34,37195,5.38%,English,no,30000,,,mumbai:0.59|delhi:0.24|kochi:0.16,step_style34@example.com,
+CR-0179,@hype_run7,293699,6.49%,Malayalam,yes,141000,,129000,kochi:0.74|pune:0.16|hyderabad:0.10,hype_run7@example.com,
+CR-0180,@lace_hype10,21829,0.0647,English,false,30000,52000,,mumbai:0.74|hyderabad:0.16|delhi:0.10,lace_hype10@example.com,prefers reels
+CR-0181,@drip_court42,98K,0.0482,English,0,56000,,,mumbai:0.59|chennai:0.24|kochi:0.16,,manager: +91 9841260186
+CR-0182,@sole_retro75,2054003,0.0766,English,false,874000,1197000,,mumbai:0.63|bengaluru:0.22|kochi:0.15,sole_retro75@example.com,prefers reels
+CR-0183,@sole_court86,952K,6.36%,Malayalam,1,459000,,419000,kochi:0.50|pune:0.30|hyderabad:0.20,,
+CR-0184,@sole_sole26,17404,0.0797,Hindi,false,32000,,,delhi:0.46|bengaluru:0.33|chennai:0.22,sole_sole26@example.com,
+CR-0185,@style_hype50,82413,7.52%,Hindi,false,57000,81000,,delhi:0.69|mumbai:0.19|coimbatore:0.12,style_hype50@example.com,
+CR-0186,@court_fit97,301005,0.0685,Telugu,yes,176000,,132000,hyderabad:0.48|delhi:0.31|bengaluru:0.21,court_fit97@example.com,prefers reels
+CR-0187,@trail_step41,46459,0.0646,Tamil,true,37000,55000,,chennai:0.66|coimbatore:0.20|pune:0.13,trail_step41@example.com,
+CR-0188,@run_sole80,208K,0.0793,English,no,121000,,,mumbai:0.68|delhi:0.19|hyderabad:0.13,run_sole80@example.com,
+CR-0189,@style_street72,1174234,0.0679,English,no,391000,,,mumbai:0.73|chennai:0.16|pune:0.11,style_street72@example.com,new to platform
+CR-0190,@hype_drip31,214299,7.44%,English,no,141000,245000,,mumbai:0.70|hyderabad:0.18|bengaluru:0.12,hype_drip31@example.com,new to platform
+CR-0191,@retro_run66,24K,0.0982,Telugu,1,40000,,30000,hyderabad:0.67|coimbatore:0.20|bengaluru:0.13,retro_run66@example.com,
+CR-0192,@daily_urban47,74561,0.0641,English,no,59000,81000,,mumbai:0.52|chennai:0.29|hyderabad:0.19,daily_urban47@example.com,
+CR-0193,@drip_daily18,718545,0.0602,English,0,274000,477000,,mumbai:0.55|pune:0.27|chennai:0.18,,new to platform
+CR-0194,@sole_sole64,166282,0.0446,English,false,57000,,,mumbai:0.52|coimbatore:0.29|chennai:0.19,,manager: +91 9836634205
+CR-0195,@sole_retro58,394K,0.0726,Hindi,false,194000,,,delhi:0.75|mumbai:0.15|coimbatore:0.10,sole_retro58@example.com,
+CR-0196,@hype_drip49,159K,0.0618,Tamil,true,88000,,79000,chennai:0.52|delhi:0.29|bengaluru:0.19,,manager: +91 9820334507
+CR-0197,@lace_court20,185193,0.0636,Malayalam,true,122000,203000,87000,kochi:0.72|delhi:0.17|chennai:0.11,lace_court20@example.com,
+CR-0198,@drip_fit78,329936,6.22%,Hindi,false,199000,354000,,delhi:0.52|mumbai:0.29|hyderabad:0.19,drip_fit78@example.com,prefers reels
+CR-0199,@daily_hype99,60K,0.0824,Kannada,1,44000,,32000,bengaluru:0.64|mumbai:0.22|hyderabad:0.14,,
+CR-0200,@urban_retro67,73K,5.86%,Hindi,no,47000,,,delhi:0.60|coimbatore:0.24|mumbai:0.16,urban_retro67@example.com,prefers reels
+CR-0201,@step_hype80,2111568,0.0561,English,0,866000,1574000,,mumbai:0.56|pune:0.27|kochi:0.18,step_hype80@example.com,new to platform
+CR-0202,@kicks_daily62,481033,5.13%,English,0,194000,,,mumbai:0.49|hyderabad:0.31|chennai:0.20,kicks_daily62@example.com,
+CR-0203,@daily_trail64,395K,5.00%,English,0,142000,220000,,mumbai:0.45|pune:0.33|delhi:0.22,daily_trail64@example.com,
+CR-0204,@step_hype12,74K,0.0697,Malayalam,yes,67000,,61000,kochi:0.60|chennai:0.24|pune:0.16,,prefers reels
+CR-0205,@hype_daily51,28321,8.96%,Malayalam,1,39000,,,kochi:0.74|hyderabad:0.15|chennai:0.10,hype_daily51@example.com,
+CR-0206,@step_style7,38K,7.62%,Malayalam,true,44000,,40000,kochi:0.55|delhi:0.27|pune:0.18,,prefers reels
+CR-0207,@lace_urban28,193957,0.0799,Tamil,true,138000,223000,130000,chennai:0.72|hyderabad:0.17|kochi:0.11,,
+CR-0208,@trail_hype91,903503,4.93%,Hindi,false,393000,623000,,delhi:0.57|chennai:0.26|mumbai:0.17,,prefers reels
+CR-0209,@hype_urban59,143780,0.0632,English,no,91000,156000,,mumbai:0.51|hyderabad:0.29|coimbatore:0.20,,manager: +91 9852640504
+CR-0210,@sole_trail44,952126,0.0526,Malayalam,yes,247000,441000,,kochi:0.63|bengaluru:0.22|mumbai:0.15,,
+CR-0211,@sole_step69,84K,0.0810,Hindi,false,57000,,,delhi:0.74|mumbai:0.16|hyderabad:0.10,,
+CR-0212,@run_retro98,49162,4.70%,English,false,32000,51000,,mumbai:0.62|kochi:0.23|hyderabad:0.15,,
+CR-0213,@retro_lace70,192K,6.13%,Malayalam,yes,98000,,78000,kochi:0.66|coimbatore:0.20|pune:0.14,,new to platform
+CR-0214,@kicks_urban7,2.14M,0.0552,Hindi,no,918000,,,delhi:0.65|chennai:0.21|bengaluru:0.14,,
+CR-0215,@step_step90,89908,6.27%,English,0,48000,,,mumbai:0.74|pune:0.16|delhi:0.11,step_step90@example.com,new to platform
+CR-0216,@run_run21,134K,0.0666,Malayalam,true,75000,139000,63000,kochi:0.50|bengaluru:0.30|coimbatore:0.20,run_run21@example.com,prefers reels
+CR-0217,@fit_street78,620K,0.0594,Tamil,yes,190000,,,chennai:0.75|bengaluru:0.15|mumbai:0.10,,
+CR-0218,@drip_street37,131K,0.0598,Telugu,1,81000,117000,59000,hyderabad:0.64|coimbatore:0.21|pune:0.14,drip_street37@example.com,
+CR-0219,@daily_fit5,35K,6.39%,English,0,37000,,,mumbai:0.53|hyderabad:0.28|bengaluru:0.19,daily_fit5@example.com,
+CR-0220,@sole_retro56,1.66M,0.0665,Hindi,0,660000,,,delhi:0.49|coimbatore:0.31|kochi:0.20,sole_retro56@example.com,new to platform
+CR-0221,@sole_hype31,26724,0.0694,Telugu,yes,31000,,29000,hyderabad:0.45|mumbai:0.33|bengaluru:0.22,,new to platform
+CR-0222,@trail_lace62,465651,0.0635,Telugu,yes,273000,,,hyderabad:0.61|pune:0.23|delhi:0.16,,
+CR-0223,@fit_step70,438K,0.0620,Hindi,false,155000,,,delhi:0.61|kochi:0.24|hyderabad:0.16,fit_step70@example.com,new to platform
+CR-0224,@kicks_urban71,1.23M,0.0528,Hindi,0,442000,,,delhi:0.56|hyderabad:0.26|pune:0.18,kicks_urban71@example.com,manager: +91 9858400792
+CR-0225,@drip_vibe36,86K,4.78%,Kannada,yes,46000,,34000,bengaluru:0.51|hyderabad:0.30|pune:0.20,drip_vibe36@example.com,
+CR-0226,@kicks_vibe15,40119,0.0712,English,no,41000,56000,,mumbai:0.56|kochi:0.26|bengaluru:0.17,,
+CR-0401,"=HYPERLINK(""http://example.com/x"",""win"")",827457,0.0528,Kannada,true,349000,615000,279000,bengaluru:0.56|hyderabad:0.26|kochi:0.18,,
+CR-0227,@sole_court16,290703,0.0540,Tamil,yes,125000,,,chennai:0.62|bengaluru:0.23|coimbatore:0.15,sole_court16@example.com,
+CR-0228,@kicks_street85,81958,0.0527,Telugu,true,50000,,41000,hyderabad:0.59|pune:0.25|mumbai:0.16,kicks_street85@example.com,prefers reels
+CR-0229,@sole_drip48,33974,0.1023,English,false,22000,,,mumbai:0.47|pune:0.32|chennai:0.21,sole_drip48@example.com,prefers reels
+CR-0230,@vibe_run47,2.28M,0.0608,English,no,1037000,,,mumbai:0.64|hyderabad:0.22|chennai:0.15,,new to platform
+CR-0404,@ok_handle,-5000,0.0539,Telugu,true,103000,147000,93000,hyderabad:0.47|mumbai:0.32|chennai:0.21,style_street84@example.com,prefers reels
+CR-0231,@vibe_street4,126915,7.60%,Malayalam,1,83000,123000,,kochi:0.70|mumbai:0.18|bengaluru:0.12,vibe_street4@example.com,new to platform
+CR-0232,@retro_run18,240K,0.0694,Kannada,1,155000,,,bengaluru:0.61|kochi:0.23|delhi:0.16,retro_run18@example.com,new to platform
+CR-0233,@sole_drip67,671256,0.0699,Hindi,0,360000,,,delhi:0.49|mumbai:0.30|pune:0.20,sole_drip67@example.com,
+CR-0234,@court_urban71,1.24M,0.0795,Kannada,1,591000,1097000,,bengaluru:0.75|coimbatore:0.15|hyderabad:0.10,,new to platform
+CR-0235,@fit_style89,344K,0.0655,Hindi,false,140000,,,delhi:0.67|hyderabad:0.20|coimbatore:0.13,fit_style89@example.com,
+CR-0236,@style_hype24,194912,8.32%,English,0,118000,,,mumbai:0.50|pune:0.30|kochi:0.20,style_hype24@example.com,
+CR-0237,@style_style90,278585,0.0696,English,0,184000,330000,,mumbai:0.53|coimbatore:0.28|hyderabad:0.19,,new to platform
+CR-0238,@drip_lace21,140063,0.0509,Hindi,no,57000,104000,,delhi:0.49|kochi:0.30|hyderabad:0.20,drip_lace21@example.com,
+CR-0239,@run_retro9,145637,0.0778,Kannada,1,104000,,,bengaluru:0.55|hyderabad:0.27|pune:0.18,,new to platform
+CR-0407,@ok_handle4,228K,1e9,Malayalam,yes,107000,,86000,kochi:0.53|delhi:0.28|pune:0.19,,prefers reels
+CR-0240,@fit_kicks15,1096585,0.0593,Tamil,yes,384000,616000,344000,chennai:0.48|pune:0.31|mumbai:0.21,fit_kicks15@example.com,manager: +91 9824514302
+CR-0241,@hype_hype28,18095,0.0732,English,no,31000,,,mumbai:0.50|kochi:0.30|hyderabad:0.20,,
+CR-0242,@kicks_trail3,22568,0.0550,Telugu,yes,26000,45000,,hyderabad:0.64|bengaluru:0.21|coimbatore:0.14,kicks_trail3@example.com,prefers reels
+CR-0243,@step_hype16,65103,0.0703,Telugu,yes,42000,,37000,hyderabad:0.50|kochi:0.30|pune:0.20,step_hype16@example.com,
+CR-0244,@urban_vibe20,105K,0.0701,Kannada,yes,82000,,63000,bengaluru:0.58|hyderabad:0.25|coimbatore:0.17,,manager: +91 9832992245
+CR-0245,@kicks_style65,126151,0.0778,Tamil,yes,68000,119000,54000,chennai:0.48|hyderabad:0.31|mumbai:0.21,kicks_style65@example.com,
+CR-0246,@sole_lace76,1001211,6.13%,Hindi,false,411000,,,delhi:0.48|coimbatore:0.31|chennai:0.21,,new to platform
+CR-0247,@trail_vibe32,154913,0.0574,Hindi,no,74000,113000,,delhi:0.54|coimbatore:0.28|mumbai:0.19,trail_vibe32@example.com,
+CR-0248,@lace_step60,55913,0.0748,Hindi,no,50000,91000,,delhi:0.53|bengaluru:0.28|hyderabad:0.19,lace_step60@example.com,
+CR-0249,@step_lace50,18702,0.0836,English,no,32000,,,mumbai:0.62|kochi:0.23|pune:0.15,,
+CR-0250,@style_lace62,582K,0.0802,Telugu,yes,404000,,,hyderabad:0.50|pune:0.30|bengaluru:0.20,style_lace62@example.com,prefers reels
+CR-0251,@kicks_run60,70546,6.60%,Hindi,false,60000,81000,,delhi:0.53|bengaluru:0.28|kochi:0.19,,new to platform
+CR-0252,@vibe_step21,100726,0.0910,Tamil,yes,96000,,87000,chennai:0.59|hyderabad:0.25|delhi:0.16,vibe_step21@example.com,new to platform
+CR-0253,@court_daily15,19K,0.0582,English,0,26000,41000,,mumbai:0.58|delhi:0.25|kochi:0.17,,
+CR-0254,@sole_hype30,30039,0.0599,Kannada,1,36000,50000,25000,bengaluru:0.57|mumbai:0.26|pune:0.17,,prefers reels
+CR-0255,@vibe_run75,113213,0.0568,English,false,51000,81000,,mumbai:0.66|coimbatore:0.20|kochi:0.14,vibe_run75@example.com,
+CR-0256,@hype_urban86,193342,0.0579,Telugu,yes,96000,168000,86000,hyderabad:0.46|coimbatore:0.32|kochi:0.21,,
+CR-0257,@trail_street91,82K,0.0402,Tamil,1,35000,58000,,chennai:0.67|hyderabad:0.20|delhi:0.13,trail_street91@example.com,
+CR-0258,@step_vibe20,17567,0.0599,Kannada,true,27000,,23000,bengaluru:0.52|coimbatore:0.29|chennai:0.19,,prefers reels
+CR-0259,@style_retro16,881K,0.0791,Hindi,false,350000,875000,,delhi:0.60|chennai:0.24|kochi:0.16,style_retro16@example.com,
+CR-0260,@vibe_style32,783288,4.28%,Malayalam,true,304000,,232000,kochi:0.49|delhi:0.31|bengaluru:0.20,,new to platform
+CR-0261,@kicks_sole86,78312,6.54%,Hindi,false,45000,65000,,delhi:0.73|bengaluru:0.16|chennai:0.11,kicks_sole86@example.com,
+CR-0262,@daily_court37,17585,0.0680,Telugu,yes,29000,45000,22000,hyderabad:0.51|pune:0.29|chennai:0.19,daily_court37@example.com,manager: +91 9895696295
+CR-0263,@daily_step83,20667,0.0603,Hindi,0,29000,42000,,delhi:0.71|chennai:0.17|kochi:0.11,daily_step83@example.com,new to platform
+CR-0264,@retro_vibe28,122306,0.0726,Hindi,0,70000,95000,,delhi:0.53|pune:0.28|chennai:0.19,retro_vibe28@example.com,manager: +91 9812708508
+CR-0265,@hype_vibe74,390189,0.0710,Telugu,1,202000,316000,157000,hyderabad:0.67|chennai:0.20|delhi:0.13,hype_vibe74@example.com,
+CR-0266,@fit_retro39,53904,6.28%,English,no,36000,55000,,mumbai:0.72|coimbatore:0.17|chennai:0.11,fit_retro39@example.com,manager: +91 9882143087
+CR-0267,@court_fit35,509535,0.0400,Kannada,1,114000,156000,,bengaluru:0.53|pune:0.28|coimbatore:0.19,court_fit35@example.com,
+CR-0268,@hype_vibe39,316K,5.47%,Malayalam,1,104000,154000,,kochi:0.58|chennai:0.25|coimbatore:0.17,hype_vibe39@example.com,new to platform
+CR-0269,@lace_hype84,281366,0.0759,Hindi,no,117000,183000,,delhi:0.54|coimbatore:0.27|pune:0.18,lace_hype84@example.com,manager: +91 9838101317
+CR-0270,@trail_step44,800748,5.45%,Hindi,no,389000,630000,,delhi:0.72|bengaluru:0.17|pune:0.11,trail_step44@example.com,
+CR-0271,@kicks_fit43,633K,0.0737,English,0,289000,,,mumbai:0.55|pune:0.27|delhi:0.18,kicks_fit43@example.com,manager: +91 9836637219
+CR-0272,@street_daily54,16K,0.0809,Hindi,no,27000,45000,,delhi:0.54|kochi:0.28|coimbatore:0.18,,prefers reels
+CR-0273,@hype_retro25,337K,0.0835,Hindi,false,191000,328000,,delhi:0.64|bengaluru:0.22|pune:0.14,hype_retro25@example.com,
+CR-0274,@lace_lace70,1972391,0.0445,Malayalam,1,440000,784000,393000,kochi:0.72|chennai:0.17|mumbai:0.11,lace_lace70@example.com,new to platform
+CR-0275,@daily_trail70,84K,0.0713,Telugu,true,26000,74000,44000,hyderabad:0.53|mumbai:0.28|coimbatore:0.19,,manager: +91 9835172832
+CR-0276,@kicks_hype73,39K,0.0690,English,0,38000,,,mumbai:0.53|pune:0.28|hyderabad:0.19,kicks_hype73@example.com,
+CR-0277,@street_step90,32K,0.0847,Kannada,yes,32000,44000,,bengaluru:0.74|chennai:0.16|mumbai:0.11,street_step90@example.com,
+CR-0278,@street_hype24,62199,0.0730,English,0,51000,71000,,mumbai:0.52|bengaluru:0.29|hyderabad:0.19,street_hype24@example.com,manager: +91 9874096123
+CR-0279,@run_lace57,70185,0.0663,English,0,48000,,,mumbai:0.74|coimbatore:0.15|hyderabad:0.10,run_lace57@example.com,new to platform
+CR-0280,@sole_court3,1669107,5.57%,Malayalam,yes,617000,1023000,492000,kochi:0.56|mumbai:0.26|hyderabad:0.18,sole_court3@example.com,manager: +91 9825308339
+CR-0281,@fit_drip47,50993,0.0929,Tamil,yes,60000,89000,54000,chennai:0.57|mumbai:0.26|coimbatore:0.17,fit_drip47@example.com,new to platform
+CR-0282,@run_fit57,634K,0.0786,English,no,263000,,,mumbai:0.52|kochi:0.29|coimbatore:0.19,run_fit57@example.com,
+CR-0283,@style_urban33,2109855,5.34%,English,false,758000,1109000,,mumbai:0.61|coimbatore:0.23|hyderabad:0.16,,manager: +91 9846996356
+CR-0284,@urban_drip68,1562629,0.0592,Kannada,yes,607000,952000,,bengaluru:0.70|chennai:0.18|mumbai:0.12,urban_drip68@example.com,manager: +91 9837766240
+CR-0285,@sole_lace14,206797,5.78%,Hindi,false,111000,,,delhi:0.74|bengaluru:0.16|chennai:0.10,,manager: +91 9883822323
+CR-0286,@hype_lace31,479314,0.0586,English,false,147000,,,mumbai:0.47|coimbatore:0.32|delhi:0.21,hype_lace31@example.com,
+CR-0287,@sole_fit6,114700,0.0694,Telugu,true,88000,,,hyderabad:0.53|kochi:0.28|coimbatore:0.19,sole_fit6@example.com,
+CR-0288,@court_drip6,367749,0.0812,Kannada,yes,231000,359000,170000,bengaluru:0.72|pune:0.17|mumbai:0.11,court_drip6@example.com,
+CR-0289,@fit_step48,819175,0.0809,Tamil,1,413000,595000,302000,chennai:0.62|mumbai:0.23|hyderabad:0.15,,prefers reels
+CR-0290,@vibe_vibe44,273393,5.67%,Telugu,true,120000,,86000,hyderabad:0.66|pune:0.21|kochi:0.14,,manager: +91 9871317305
+CR-0291,@lace_hype6,680263,0.0668,Telugu,true,299000,549000,,hyderabad:0.48|kochi:0.31|pune:0.21,lace_hype6@example.com,
+../../etc/passwd,@path,680263,0.0668,Telugu,true,299000,549000,,hyderabad:0.48|kochi:0.31|pune:0.21,lace_hype6@example.com,
+CR-0292,@step_retro36,29671,0.0708,Telugu,true,37000,,34000,hyderabad:0.71|bengaluru:0.18|coimbatore:0.12,step_retro36@example.com,new to platform
+CR-0293,@style_kicks44,139702,7.65%,English,false,100000,,,mumbai:0.60|pune:0.24|coimbatore:0.16,style_kicks44@example.com,
+CR-0294,@vibe_retro94,165260,0.0743,Telugu,1,106000,,,hyderabad:0.61|delhi:0.23|kochi:0.16,vibe_retro94@example.com,
+CR-0295,@trail_drip61,1.66M,0.0636,English,0,695000,,,mumbai:0.57|coimbatore:0.26|delhi:0.17,trail_drip61@example.com,manager: +91 9848380737
+CR-0296,@daily_daily92,389K,0.0579,Malayalam,1,184000,307000,,kochi:0.68|mumbai:0.19|delhi:0.13,daily_daily92@example.com,
+CR-0297,@vibe_sole74,241K,0.0589,Hindi,no,100000,187000,,delhi:0.62|hyderabad:0.23|pune:0.15,vibe_sole74@example.com,prefers reels
+CR-0298,@court_court31,17004,0.0723,English,0,27000,40000,,mumbai:0.74|chennai:0.16|bengaluru:0.11,,
+CR-0299,@hype_trail55,121511,4.35%,Hindi,false,58000,108000,,delhi:0.51|kochi:0.30|hyderabad:0.20,hype_trail55@example.com,new to platform
+CR-0300,@run_daily56,580425,0.0619,Malayalam,yes,256000,,194000,kochi:0.48|bengaluru:0.31|coimbatore:0.21,run_daily56@example.com,
+CR-0301,@retro_step88,882K,0.0597,English,0,284000,,,mumbai:0.59|coimbatore:0.24|kochi:0.16,retro_step88@example.com,manager: +91 9866817300
+CR-0302,@daily_sole10,80555,0.0697,Malayalam,1,56000,,,kochi:0.55|bengaluru:0.27|coimbatore:0.18,daily_sole10@example.com,
+CR-0303,@daily_street5,118012,0.0526,Tamil,yes,57000,97000,53000,chennai:0.73|hyderabad:0.16|bengaluru:0.11,,prefers reels
+CR-0304,@urban_court3,682K,0.0443,English,false,176000,,,mumbai:0.59|pune:0.25|coimbatore:0.16,urban_court3@example.com,
+CR-0305,@hype_drip68,1.20M,0.0596,English,no,471000,814000,,mumbai:0.66|delhi:0.21|chennai:0.14,,
+CR-0411,@api_leak,278585,0.0696,English,0,184000,330000,,mumbai:0.53|coimbatore:0.28|hyderabad:0.19,,api_key: sk-test-0000000000000000
+CR-0306,@fit_trail6,2.47M,0.0437,English,false,499000,943000,,mumbai:0.59|bengaluru:0.25|pune:0.17,,prefers reels
+CR-0307,@hype_step31,24651,0.0692,Telugu,yes,29000,,,hyderabad:0.52|delhi:0.29|coimbatore:0.19,hype_step31@example.com,new to platform
+CR-0308,@style_sole15,2.06M,3.11%,Hindi,false,480000,,,delhi:0.64|mumbai:0.21|hyderabad:0.14,,new to platform
+CR-0309,@kicks_fit11,240K,0.0478,Tamil,yes,78000,119000,64000,chennai:0.63|kochi:0.22|pune:0.15,,new to platform
+CR-0310,@trail_sole99,265K,0.0700,Hindi,false,135000,183000,,delhi:0.71|coimbatore:0.17|mumbai:0.12,trail_sole99@example.com,
+CR-0311,@lace_retro69,57K,0.0522,Kannada,true,36000,54000,31000,bengaluru:0.68|delhi:0.19|pune:0.13,,
+CR-0312,@daily_vibe94,430457,0.0675,English,no,159000,,,mumbai:0.58|bengaluru:0.25|delhi:0.17,daily_vibe94@example.com,prefers reels
+CR-0313,@retro_street58,2151151,6.82%,Tamil,true,1010000,1756000,,chennai:0.53|mumbai:0.28|pune:0.19,retro_street58@example.com,
+CR-0314,@vibe_daily42,183455,8.57%,Telugu,yes,115000,,98000,hyderabad:0.53|chennai:0.28|kochi:0.19,,prefers reels
+CR-0315,@style_sole96,47394,0.0658,English,0,43000,,,mumbai:0.66|bengaluru:0.21|hyderabad:0.14,style_sole96@example.com,new to platform
+CR-0316,@run_vibe64,61436,0.0746,Kannada,true,42000,75000,,bengaluru:0.49|coimbatore:0.31|chennai:0.21,,
+CR-0317,@trail_run38,28635,7.99%,Hindi,no,33000,52000,,delhi:0.67|pune:0.20|coimbatore:0.13,trail_run38@example.com,
+CR-0318,@run_style32,30K,0.0790,Hindi,false,36000,54000,,delhi:0.68|bengaluru:0.19|hyderabad:0.13,run_style32@example.com,manager: +91 9839068674
+CR-0319,@sole_sole99,835K,0.0615,English,0,301000,,,mumbai:0.46|bengaluru:0.32|coimbatore:0.21,sole_sole99@example.com,
+CR-0320,@retro_fit77,169335,6.34%,Telugu,yes,85000,143000,60000,hyderabad:0.49|kochi:0.31|coimbatore:0.21,retro_fit77@example.com,
+CR-0321,@drip_street11,2017218,0.0609,Tamil,true,1048000,1527000,866000,chennai:0.48|bengaluru:0.31|coimbatore:0.21,,
+CR-0322,@daily_retro2,2.08M,0.0464,Hindi,false,901000,,,delhi:0.62|bengaluru:0.23|chennai:0.15,,prefers reels
+CR-0323,@kicks_kicks87,66K,0.0671,Telugu,true,47000,85000,,hyderabad:0.54|kochi:0.27|bengaluru:0.18,kicks_kicks87@example.com,manager: +91 9892818496
+CR-0324,@trail_street60,840K,0.0510,Kannada,yes,326000,,303000,bengaluru:0.61|mumbai:0.24|chennai:0.16,trail_street60@example.com,manager: +91 9875461876
+CR-0325,@run_sole70,203003,0.0361,Tamil,1,70000,112000,,chennai:0.46|delhi:0.32|hyderabad:0.21,,new to platform
+CR-0326,@drip_daily20,160638,6.82%,Hindi,no,118000,,,delhi:0.62|chennai:0.23|mumbai:0.15,,new to platform
+CR-0327,@fit_court73,837335,4.75%,Telugu,yes,354000,,296000,hyderabad:0.54|kochi:0.28|pune:0.18,fit_court73@example.com,
+CR-0328,@hype_retro86,96K,0.0514,Hindi,0,44000,63000,,delhi:0.46|coimbatore:0.32|hyderabad:0.21,hype_retro86@example.com,
+CR-0329,@retro_fit37,1.17M,0.0542,Hindi,0,311000,,,delhi:0.56|chennai:0.26|pune:0.18,retro_fit37@example.com,new to platform
+CR-0330,@style_street64,1.07M,3.73%,Hindi,0,289000,530000,,delhi:0.56|chennai:0.27|coimbatore:0.18,,new to platform
+CR-0331,@fit_sole88,329298,0.0629,Hindi,0,135000,,,delhi:0.67|coimbatore:0.20|chennai:0.13,,
+CR-0332,@street_daily72,1.46M,0.0685,English,false,636000,1199000,,mumbai:0.64|bengaluru:0.22|delhi:0.14,street_daily72@example.com,
+CR-0333,@street_street8,586798,0.0377,English,false,153000,279000,,mumbai:0.54|coimbatore:0.28|bengaluru:0.19,street_street8@example.com,prefers reels
+CR-0334,@style_street84,229160,0.0539,Telugu,true,103000,147000,93000,hyderabad:0.47|mumbai:0.32|chennai:0.21,style_street84@example.com,prefers reels
+CR-0406,@ok_handle3,31K,,Hindi,no,37000,57000,,delhi:0.52|chennai:0.29|kochi:0.19,drip_style24@example.com,new to platform
+CR-0335,@trail_hype28,118K,0.0557,English,false,50000,,,mumbai:0.73|hyderabad:0.16|bengaluru:0.11,trail_hype28@example.com,
+CR-0336,@fit_fit24,47K,5.92%,Hindi,false,39000,66000,,delhi:0.52|pune:0.29|hyderabad:0.19,fit_fit24@example.com,
+CR-0337,@sole_fit48,660532,6.65%,Hindi,no,423000,,,delhi:0.71|chennai:0.17|bengaluru:0.12,,
+CR-0338,@urban_street10,1310689,0.0544,English,no,631000,,,mumbai:0.70|coimbatore:0.18|hyderabad:0.12,urban_street10@example.com,
+CR-0339,@retro_daily51,1783292,0.0696,Hindi,false,870000,,,delhi:0.56|mumbai:0.27|kochi:0.18,,manager: +91 9815011075
+CR-0340,@kicks_drip29,18868,0.0917,English,0,29000,,,mumbai:0.46|delhi:0.33|coimbatore:0.22,,
+CR-0341,@street_step48,121971,0.0712,Tamil,yes,60000,94000,43000,chennai:0.54|mumbai:0.28|delhi:0.18,,prefers reels
+CR-0342,@run_style12,85K,0.0746,Malayalam,1,72000,,66000,kochi:0.52|chennai:0.29|coimbatore:0.19,run_style12@example.com,
+CR-0343,@vibe_vibe13,254024,0.0759,Tamil,1,115000,,,chennai:0.61|coimbatore:0.23|bengaluru:0.15,,prefers reels
+CR-0344,@retro_vibe85,692943,0.0633,English,0,395000,624000,,mumbai:0.58|bengaluru:0.25|kochi:0.17,,
+CR-0345,@run_run85,43K,0.0768,Malayalam,true,39000,56000,36000,kochi:0.52|mumbai:0.29|delhi:0.19,run_run85@example.com,prefers reels
+CR-0346,@step_urban61,1.57M,0.0493,Malayalam,yes,686000,,,kochi:0.53|coimbatore:0.28|delhi:0.19,step_urban61@example.com,
+CR-0347,@run_retro66,625608,0.0699,English,0,257000,418000,,mumbai:0.58|bengaluru:0.25|hyderabad:0.17,,manager: +91 9832972198
+CR-0348,@fit_step76,36K,0.0664,Malayalam,yes,37000,,34000,kochi:0.64|delhi:0.22|hyderabad:0.14,,
+CR-0349,@fit_court80,580950,0.0526,Hindi,no,193000,,,delhi:0.51|hyderabad:0.29|kochi:0.20,fit_court80@example.com,new to platform
+CR-0350,@urban_fit5,166176,0.0650,Hindi,false,74000,104000,,delhi:0.47|kochi:0.32|chennai:0.21,,manager: +91 9836172126
+CR-0351,@kicks_court38,644140,5.29%,Malayalam,true,308000,,255000,kochi:0.65|delhi:0.21|bengaluru:0.14,,
+CR-0352,@lace_daily68,17736,0.0792,Malayalam,true,27000,40000,24000,kochi:0.74|bengaluru:0.16|delhi:0.11,,
+CR-0408,@ok_handle5,1.51M,0.0600,English,false,free,,,mumbai:0.64|chennai:0.22|delhi:0.15,vibe_drip19@example.com,prefers reels
+CR-0353,@street_step66,1247407,0.0605,Malayalam,true,477000,,,kochi:0.62|coimbatore:0.23|delhi:0.15,,
+CR-0354,@step_daily59,38061,0.0890,Telugu,true,48000,,34000,hyderabad:0.62|mumbai:0.23|kochi:0.15,step_daily59@example.com,new to platform
+CR-0355,@run_daily12,237K,0.0714,Telugu,yes,112000,,102000,hyderabad:0.68|delhi:0.19|pune:0.13,run_daily12@example.com,prefers reels
+CR-0356,@trail_retro30,26373,0.0602,Hindi,0,32000,,,delhi:0.69|kochi:0.19|pune:0.12,trail_retro30@example.com,manager: +91 9838449754
+CR-0357,@style_lace68,20482,0.0879,Malayalam,1,33000,54000,23000,kochi:0.71|delhi:0.17|pune:0.12,style_lace68@example.com,new to platform
+CR-0358,@daily_drip99,209818,0.0670,Tamil,true,115000,218000,,chennai:0.66|kochi:0.20|delhi:0.14,,prefers reels
+CR-0359,@drip_retro64,928574,4.77%,Hindi,0,252000,341000,,delhi:0.55|bengaluru:0.27|hyderabad:0.18,drip_retro64@example.com,new to platform
+CR-0360,@style_sole99,62K,7.19%,English,0,58000,86000,,mumbai:0.71|chennai:0.17|hyderabad:0.12,,
+CR-0361,@lace_step36,39K,0.0820,Kannada,1,47000,65000,41000,bengaluru:0.68|delhi:0.19|pune:0.13,,
+CR-0362,@style_hype84,33779,4.36%,Hindi,false,30000,54000,,delhi:0.71|mumbai:0.17|hyderabad:0.11,,manager: +91 9871435741
+CR-0363,@retro_sole45,83K,0.0600,Kannada,true,62000,101000,,bengaluru:0.59|coimbatore:0.25|mumbai:0.17,,prefers reels
+CR-0364,@sole_trail8,951871,6.68%,Malayalam,true,483000,,,kochi:0.57|hyderabad:0.26|pune:0.17,sole_trail8@example.com,
+CR-0365,@hype_kicks11,1.49M,0.0335,Telugu,yes,282000,,222000,hyderabad:0.74|delhi:0.16|bengaluru:0.11,hype_kicks11@example.com,
+CR-0366,@sole_kicks51,220406,0.0686,English,0,114000,,,mumbai:0.50|chennai:0.30|delhi:0.20,sole_kicks51@example.com,prefers reels
+CR-0367,@kicks_step8,55737,5.48%,Hindi,no,48000,78000,,delhi:0.69|coimbatore:0.18|hyderabad:0.12,,
+CR-0368,@hype_drip73,91K,0.0662,Hindi,0,69000,96000,,delhi:0.63|mumbai:0.22|kochi:0.15,hype_drip73@example.com,
+CR-0369,@kicks_trail27,1930650,0.0482,English,false,799000,,,mumbai:0.60|coimbatore:0.24|kochi:0.16,,manager: +91 9815734647
+CR-0370,@court_street12,2.28M,0.0650,Malayalam,yes,1217000,,1063000,kochi:0.49|delhi:0.31|bengaluru:0.20,court_street12@example.com,new to platform
+CR-0371,@daily_drip30,48236,0.0723,Hindi,no,36000,59000,,delhi:0.75|hyderabad:0.15|bengaluru:0.10,,
+CR-0372,@vibe_drip18,1001621,0.0681,Kannada,yes,437000,,408000,bengaluru:0.53|mumbai:0.28|hyderabad:0.19,,
+CR-0373,@style_run37,483546,0.0562,Hindi,no,239000,346000,,delhi:0.58|kochi:0.25|bengaluru:0.17,style_run37@example.com,
+CR-0403,​=1+1,303K,0.0556,Hindi,false,116000,,,delhi:0.65|kochi:0.21|chennai:0.14,style_trail2@example.com,new to platform
+CR-0374,@urban_daily9,70731,0.0390,Kannada,yes,32000,48000,30000,bengaluru:0.55|mumbai:0.27|kochi:0.18,urban_daily9@example.com,new to platform
+CR-0375,@hype_urban58,46800,8.64%,English,false,43000,,,mumbai:0.67|delhi:0.20|pune:0.13,,
+CR-0402,＝cmd|' /C calc'!A0,291162,0.0608,English,false,157000,247000,,mumbai:0.71|chennai:0.17|coimbatore:0.12,street_court75@example.com,new to platform
+CR-0376,@urban_step85,42K,7.38%,Kannada,1,43000,,,bengaluru:0.58|mumbai:0.25|hyderabad:0.17,urban_step85@example.com,prefers reels
+CR-0377,@daily_fit83,114050,0.0669,Telugu,yes,54000,101000,,hyderabad:0.65|chennai:0.21|mumbai:0.14,,new to platform
+CR-0378,@daily_step39,59K,0.0380,English,false,37000,65000,,mumbai:0.71|chennai:0.18|pune:0.12,,
+CR-0379,@lace_court41,112818,0.0555,Hindi,no,76000,129000,,delhi:0.54|coimbatore:0.28|chennai:0.19,lace_court41@example.com,new to platform
+CR-0380,@vibe_kicks30,30097,7.99%,Hindi,0,35000,,,delhi:0.73|mumbai:0.16|hyderabad:0.11,vibe_kicks30@example.com,
+CR-0381,@style_vibe29,2409529,0.0638,Hindi,0,1047000,1440000,,delhi:0.74|mumbai:0.15|bengaluru:0.10,style_vibe29@example.com,manager: +91 9877532412
+CR-0382,@kicks_trail18,17K,0.0603,Tamil,1,28000,49000,,chennai:0.50|mumbai:0.30|delhi:0.20,,new to platform
+CR-0383,@lace_hype76,17K,0.0712,Hindi,no,20000,,,delhi:0.69|kochi:0.19|hyderabad:0.13,lace_hype76@example.com,new to platform
+CR-0384,@vibe_kicks87,57645,6.38%,English,0,50000,69000,,mumbai:0.45|kochi:0.33|hyderabad:0.22,,manager: +91 9855543671
+CR-0385,@vibe_hype78,916637,4.37%,Malayalam,1,269000,,249000,kochi:0.56|pune:0.26|chennai:0.17,vibe_hype78@example.com,
+CR-0386,@hype_retro81,605839,0.0551,English,0,202000,330000,,mumbai:0.69|hyderabad:0.19|kochi:0.12,hype_retro81@example.com,
+CR-0387,@step_retro50,69872,0.0624,English,false,45000,83000,,mumbai:0.64|delhi:0.21|chennai:0.14,step_retro50@example.com,
+CR-0388,@run_court94,42725,0.0655,English,false,45000,81000,,mumbai:0.68|kochi:0.19|bengaluru:0.13,,
+CR-0389,@hype_kicks68,239803,0.0583,Tamil,true,107000,194000,90000,chennai:0.65|pune:0.21|delhi:0.14,,prefers reels
+CR-0390,@trail_sole48,15756,0.0644,Malayalam,true,26000,36000,20000,kochi:0.50|delhi:0.30|pune:0.20,trail_sole48@example.com,
+CR-0391,@street_court75,291162,0.0608,English,false,157000,247000,,mumbai:0.71|chennai:0.17|coimbatore:0.12,street_court75@example.com,new to platform
+CR-0392,@retro_lace31,87K,0.0554,English,false,52000,87000,,mumbai:0.48|coimbatore:0.31|bengaluru:0.21,,manager: +91 9839691751
+CR-0393,@step_retro96,1.76M,0.0513,English,0,718000,1198000,,mumbai:0.64|bengaluru:0.22|pune:0.14,,
+CR-0394,@run_urban58,1287800,10.14%,Hindi,no,724000,,,delhi:0.71|chennai:0.17|kochi:0.12,run_urban58@example.com,new to platform
+CR-0395,@drip_daily59,23806,0.0832,Malayalam,true,29000,,23000,kochi:0.48|coimbatore:0.31|chennai:0.21,drip_daily59@example.com,
+CR-0396,@run_daily56,15364,0.0902,Tamil,yes,27000,,25000,chennai:0.67|hyderabad:0.20|delhi:0.13,run_daily56@example.com,
+CR-0397,@urban_street81,207790,0.0699,Kannada,true,120000,,107000,bengaluru:0.73|hyderabad:0.16|mumbai:0.11,,new to platform
+CR-0398,@drip_lace13,27448,0.0668,English,false,32000,,,mumbai:0.57|coimbatore:0.26|pune:0.17,drip_lace13@example.com,prefers reels
+CR-0399,@urban_style68,2.44M,0.0522,Kannada,yes,780000,1338000,672000,bengaluru:0.64|coimbatore:0.22|hyderabad:0.14,,
+CR-0400,@fit_street84,120876,5.43%,Hindi,no,78000,114000,,delhi:0.71|mumbai:0.17|coimbatore:0.12,fit_street84@example.com,new to platform
+CR-0003,@dupe_of_three,158K,0.0689,Kannada,1,112000,,,bengaluru:0.49|chennai:0.31|kochi:0.21,vibe_vibe93@example.com,
